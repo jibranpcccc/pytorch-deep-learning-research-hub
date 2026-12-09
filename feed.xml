@@ -4,10 +4,17 @@
     <title>Deep Learning &amp; PyTorch Researchers Hub</title>
     <link>https://pytorch-deep-learning-research-hub.vercel.app/</link>
     <description>Verified community directory and updates.</description>
-    <lastBuildDate>Tue, 08 Dec 2026 07:23:58 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 07:04:16 GMT</lastBuildDate>
     <atom:link href="https://pytorch-deep-learning-research-hub.vercel.app/feed.xml" rel="self" type="application/rss+xml"/>
     <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub"/>
-                                                                                                                                                                                                                                                                                            <item>
+                                                                                                                                                                                                                                                                                                <item>
+      <title>📅 Today's Fresh Pick: OpenAI Developer Forum (Forum)</title>
+      <link>https://community.openai.com</link>
+      <guid isPermaLink="false">https://jibranpcccc.github.io/pytorch-deep-learning-research-hub/#deep-learning-pytorch-researchers-hub-github-16-2026-12-09</guid>
+      <pubDate>Wed, 09 Dec 2026 07:04:16 GMT</pubDate>
+      <description>Newly verified community added to Deep Learning &amp; PyTorch Researchers Hub: Official PyTorch open-source discussions on CUDA acceleration, model architectures, and compiler backends.</description>
+    </item>
+<item>
       <title>📅 Today's Fresh Pick: PyTorch GitHub Discussions (GitHub)</title>
       <link>https://discuss.pytorch.org</link>
       <guid isPermaLink="false">https://jibranpcccc.github.io/pytorch-deep-learning-research-hub/#deep-learning-pytorch-researchers-hub-forum-15-2026-12-08</guid>
@@ -173,13 +180,6 @@
       <link>https://news.ycombinator.com</link>
       <guid isPermaLink="false">https://jibranpcccc.github.io/pytorch-deep-learning-research-hub/#pytorch-deep-learning-research-hub-forum-20261016-1-2026-11-06</guid>
       <pubDate>Fri, 06 Nov 2026 06:05:00 GMT</pubDate>
-      <description>Newly verified community added to Deep Learning &amp; PyTorch Researchers Hub: Y Combinator's flagship intellectual community discussing software engineering, science, and startup mechanics.</description>
-    </item>
-<item>
-      <title>📅 Today's Fresh Pick: Hacker News Community (Forum)</title>
-      <link>https://news.ycombinator.com</link>
-      <guid isPermaLink="false">https://jibranpcccc.github.io/pytorch-deep-learning-research-hub/#pytorch-deep-learning-research-hub-forum-20261016-1-2026-11-04</guid>
-      <pubDate>Wed, 04 Nov 2026 06:04:56 GMT</pubDate>
       <description>Newly verified community added to Deep Learning &amp; PyTorch Researchers Hub: Y Combinator's flagship intellectual community discussing software engineering, science, and startup mechanics.</description>
     </item>
   </channel>
